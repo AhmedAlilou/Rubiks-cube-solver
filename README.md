@@ -1,7 +1,5 @@
 # Rubik's Cube CFOP Trainer
 
-🚧 **Still in Development** 🚧
-
 ## About
 
 An interactive web application built with React and Three.js that teaches the CFOP method for solving Rubik's cubes. This tool provides step-by-step visualization of cube solutions using the CFOP method (Cross, F2L, OLL, PLL).
